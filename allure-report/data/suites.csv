@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","8170","@web Handling Multiple Pages","","2026-04-05","passed","2026-04-05","","UIBasics.spec.js","",""
+"","13137","@Web UI Controlls","","2026-04-05","passed","2026-04-05","","UIBasics.spec.js","",""
+"","13037","@web Browser context -validations Error Login","","2026-04-05","failed","2026-04-05","","UIBasics.spec.js","",""
+"","15733","@webtest clent App Login","","2026-04-05","passed","2026-04-05","","clientApp.spec.js","",""

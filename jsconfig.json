@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "checkJs": false,
+    "strict": false,
+    "baseUrl": ".",
+    "paths": {},
+    "types": ["@playwright/test", "node"]
+  },
+  "include": ["tests/**/*.js", "*.js", "Utils/API.Utils.js"],
+  "exclude": ["node_modules"]
+}

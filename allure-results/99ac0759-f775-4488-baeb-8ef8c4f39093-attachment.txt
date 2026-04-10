@@ -1,0 +1,4 @@
+New page URL: https://rahulshettyacademy.com/documents-request
+Full error message: Please email us at mentor@rahulshettyacademy.com with below template to receive response 
+Extracted email ID: mentor@rahulshettyacademy.com
+Email ID entered in username field: mentor@rahulshettyacademy.com

@@ -1,0 +1,1 @@
+{"total":2,"items":[{"uid":"1873fc2239616a1e66fcef4013a809c6","name":"UIBasics.spec.js","statistic":{"failed":1,"broken":0,"skipped":0,"passed":2,"unknown":0,"total":3}},{"uid":"60efbfb8c83d4bc8450ba0f0e12805aa","name":"clientApp.spec.js","statistic":{"failed":0,"broken":0,"skipped":0,"passed":1,"unknown":0,"total":1}}]}

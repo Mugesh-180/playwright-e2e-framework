@@ -1,0 +1,28 @@
+{
+  "name": "playwright",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [],
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "regression": "npm playwright test",
+    "webTests" : "npm playwright test --grep @Web",
+    "APITests" : "npm playwright test --grep @API",
+    "SafariNewConfig" : "npm playwright test --config playwright.config1.js --project=Safari Execution"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.3.5",
+    "allure-playwright": "^3.6.0",
+    "typescript": "^6.0.2"
+  }
+}

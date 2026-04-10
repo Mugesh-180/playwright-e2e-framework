@@ -1,0 +1,38 @@
+﻿
+Running 1 test using 1 worker
+
+[1A[2K[1/1] tests\WebAPIPAart1.spec.js:18:1 ΓÇ║ @API Place the order
+[1A[2Ktests\WebAPIPAart1.spec.js:18:1 ΓÇ║ @API Place the order
+[90mundefined[39m
+
+[1A[2K{ type: [32m'Invalid'[39m, message: [32m'Access denied. No token provided.'[39m }
+
+[1A[2K  1) tests\WebAPIPAart1.spec.js:18:1 ΓÇ║ @API Place the order ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error: Order creation failed: Access denied. No token provided.
+
+       at APIUtils.js:32
+
+      30 |         console.log(orderResponseJson);
+      31 |         if (!orderResponseJson.orders) {
+    > 32 |             throw new Error(`Order creation failed: ${orderResponseJson.message || JSON.stringify(orderResponseJson)}`);
+         |                   ^
+      33 |         }
+      34 |         const orderId = orderResponseJson.orders[0];
+      35 |         console.log(orderId);
+        at APIUtils.createOrder (C:\Users\Mugesh.Kannan\Desktop\playwright\tests\APIUtils.js:32:19)
+        at C:\Users\Mugesh.Kannan\Desktop\playwright\tests\WebAPIPAart1.spec.js:12:16
+
+    attachment #1: trace (application/zip) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\WebAPIPAart1--API-Place-the-order\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\WebAPIPAart1--API-Place-the-order\trace.zip
+
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+
+[1A[2K  1 failed
+    tests\WebAPIPAart1.spec.js:18:1 ΓÇ║ @API Place the order ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+[36m  Serving HTML report at http://localhost:52438. Press Ctrl+C to quit.[39m

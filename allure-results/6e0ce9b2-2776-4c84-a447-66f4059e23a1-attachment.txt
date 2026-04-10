@@ -1,0 +1,6 @@
+Selected dropdown value: Consultant
+Selected radio button: user
+Is radio button checked: true
+Clicked on OK button in alert
+Terms checkbox checked
+Document link verified
